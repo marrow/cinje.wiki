@@ -47,7 +47,7 @@ Running `cinje.flatten(my_page())` would result in the following HTML:
 ```
 
 
-## Page Arguments
+## Header and Footer
 
 An HTML page generally contains references to external assets in the header, and usually JavaScript links are added to the bottom.  Pages also have titles and other metadata (such as social sharing details), so our generic page wrapping template should support these.  However, we're likely not going to cover every possible case, so we should provide some way to override the generation of these sections.
 
