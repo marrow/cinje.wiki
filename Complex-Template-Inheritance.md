@@ -77,7 +77,11 @@ To accomplish this, let's define two new template functions to go with the `page
 : end
 ```
 
-As a note, defining default lists like that has consequences, but it's okay in this instance because we only ever read those values.  Let's re-define the `page` wrapper template definition to allow passing values through.
+As a note, defining default lists like that has consequences, but it's okay in this instance because we only ever read those values.
+
+## Modular Page
+
+Let's re-define the `page` wrapper template definition to allow passing values through.
 
 ```python
 : def page title, header=default_header, footer=default_footer, metadata=[], styles=[], scripts=[], **attributes
@@ -112,6 +116,8 @@ Then to use the footer, add the following after the `: yield`:
 ```
 
 Now the keyword values will be applied as HTML attributes on the `<body>`, excepting `lang` which is applied to the `<html>` tag, the default body role is "document", and if a header and footer are supplied (they are by default), then metadata, styles, and scripts will be generated as appropriate.
+
+## Overloading
 
 Now you can easily use the page template, and easily override the header or footer generation.  Interestingly, you can `: use` the default ones within your overridden ones if you only wish to add more data:
 
