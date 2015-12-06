@@ -18,7 +18,7 @@ from cinje.std.html import page
 
 def app(environ, start_response):
 	start_response('200 OK', [("Content-Type": "text/html;charset=utf-8")])
-	return stream(page(title="Test page."))
+	return stream(page(title="Test page."), encoding="utf-8")
 ```
 
 If you are using [WebOb](http://webob.org/) there are potentially multiple approaches for integrating cinje templates.  The recommended method is the one that allows streaming:
@@ -30,7 +30,7 @@ from cinje.std.html import page
 
 def app(environ, start_response):
 	req = Request(environ)
-	res = Response(content_type='text/html', charset="utf8")
+	res = Response(content_type='text/html', charset="utf-8")
 	
 	res.body_iter = stream(page(title="Test page."), encoding=res.charset)
 	
