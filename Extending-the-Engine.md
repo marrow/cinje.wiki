@@ -12,6 +12,7 @@ setup(
 	entry_points = {'cinje.translator': [
 			'mytag = myproject.tag:MyTag'
 		]}
+)
 ```
 
 The entry point must refer to the class used as the code transformer.  Cinje, when transforming template source into Python source, will automatically discover and utilize any plugins declared in this way.
