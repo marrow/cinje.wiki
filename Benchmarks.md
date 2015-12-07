@@ -1,3 +1,30 @@
+## Engines
+
+| Engine            | Version | Python 2 | Python 3 | Technology | Package SLoC | Engine SLoC |
+|-------------------|---------|:--------:|:--------:|------------|-------------:|------------:|
+| bottle            | 0.12.9  |     Y    |          | 1, 2       |              |             |
+| chameleon         | 2.24    |     Y    |          |            |              |             |
+| cheetah           | 2.4.4   |     Y    |          |            |              |             |
+| cinje             | 1.0     |     Y    |     Y    |            |              |             |
+| cinje_fancy_all   | 1.0     |     Y    |     Y    |            |              |             |
+| cinje_fancy_first | 1.0     |     Y    |     Y    |            |              |             |
+| cinje_flush_all   | 1.0     |     Y    |     Y    |            |              |             |
+| cinje_flush_first | 1.0     |     Y    |          |            |              |             |
+| cinje_unsafe      | 1.0     |     Y    |          |            |              |             |
+| django            | 1.8.7   |     Y    |          |            |              |             |
+| jinja2            | 2.8     |     Y    |          |            |              |             |
+| list_append       | N/A     |     Y    |          |            |              |             |
+| list_extend       | N/A     |     Y    |          |            |              |             |
+| mako              | 1.0.3   |     Y    |          |            |              |             |
+| tenjin            | 1.1.1   |     Y    |          |            |              |             |
+| tenjin_unsafe     | 1.1.1   |     Y    |          |            |              |             |
+| tornado           | 4.3     |     Y    |          |            |              |             |
+| web2py            | 2.1.1   |     Y    |          |            |              |             |
+| wheezy.template   | 0.1.167 |     Y    |          |            |              |             |
+
+1. Class-Based
+2. Regular Expressions
+
 ## Big Table
 
 The big table test emits a 1000 row by 10 column table generated from a concrete list of dictionaries.  Results are broken down by runtime environment; not all engines are available under every version of Python.  Benchmarks are run with `MarkupSafe` optimizations in place, as this would represent a typical production deployment environment.
