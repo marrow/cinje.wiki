@@ -17,6 +17,7 @@
 1. Class-Based Usage
 2. Regular Expressions
 3. Complete Parser/Compiler/AST
+4. Streaming String Manipulation
 
 ## Big Table
 
