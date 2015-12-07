@@ -1,6 +1,6 @@
 ## Engines
 
-| Engine            | Version | Python 2 | Python 3 | Technology | Package SLoC | Engine SLoC |
+| Engine            | Version | Py 2     | Py 3     | Tech.      | Pkg. SLoC    | Tmpl. SLoC  |
 |-------------------|---------|:--------:|:--------:|------------|-------------:|------------:|
 | bottle            | 0.12.9  |     Y    |          | 1, 2       |              |             |
 | chameleon         | 2.24    |     Y    |          |            |              |             |
