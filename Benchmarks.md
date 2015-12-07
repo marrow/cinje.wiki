@@ -2,6 +2,8 @@
 
 The big table test emits a 1000 row by 10 column table generated from a concrete list of dictionaries.  Results are broken down by runtime environment; not all engines are available under every version of Python.  Benchmarks are run with `MarkupSafe` optimizations in place, as this would represent a typical production deployment environment.
 
+Variants marked as `unsafe` have escaping unceremoniously disabled.  Variants marked as `all` and `first` represent streaming results instead of monolithic buffered results.  Variants marked `first` only count the time to first iteration or "responsiveness", whereas `all` represents total iteration.
+
 ### Python 2.7
 
 | Python 2.7 Engine | msec/gen |   gen/sec | total calls | unique calls |
