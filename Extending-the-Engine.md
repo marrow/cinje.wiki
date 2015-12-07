@@ -1,5 +1,21 @@
 Currently there is a single published API.
 
+## Plugin Registration
+
+Extensions to cinje functionality are registered using the Python standard `entry_points` mechanism using the `cinje.translator` namespace.  Within your `setup.py` file you register plugins by writing something similar to the following:
+
+```python
+setup(
+	name = "myproject",
+	# ...
+	
+	entry_points = {'cinje.translator': [
+			'mytag = myproject.tag:MyTag'
+		]}
+```
+
+The entry point must refer to the class used as the code transformer.  Cinje, when transforming template source into Python source, will automatically discover and utilize any plugins declared in this way.
+
 
 ## Line Transformation
 
