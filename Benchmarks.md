@@ -1,29 +1,22 @@
 ## Engines
 
-| Engine            | Version | Py 2     | Py 3     | Tech.      | Pkg. SLoC    | Tmpl. SLoC  |
-|-------------------|---------|:--------:|:--------:|------------|-------------:|------------:|
-| bottle            | 0.12.9  |     Y    |          | 1, 2       |              |             |
-| chameleon         | 2.24    |     Y    |          |            |              |             |
-| cheetah           | 2.4.4   |     Y    |          |            |              |             |
-| cinje             | 1.0     |     Y    |     Y    |            |              |             |
-| cinje_fancy_all   | 1.0     |     Y    |     Y    |            |              |             |
-| cinje_fancy_first | 1.0     |     Y    |     Y    |            |              |             |
-| cinje_flush_all   | 1.0     |     Y    |     Y    |            |              |             |
-| cinje_flush_first | 1.0     |     Y    |          |            |              |             |
-| cinje_unsafe      | 1.0     |     Y    |          |            |              |             |
-| django            | 1.8.7   |     Y    |          |            |              |             |
-| jinja2            | 2.8     |     Y    |          |            |              |             |
-| list_append       | N/A     |     Y    |          |            |              |             |
-| list_extend       | N/A     |     Y    |          |            |              |             |
-| mako              | 1.0.3   |     Y    |          |            |              |             |
-| tenjin            | 1.1.1   |     Y    |          |            |              |             |
-| tenjin_unsafe     | 1.1.1   |     Y    |          |            |              |             |
-| tornado           | 4.3     |     Y    |          |            |              |             |
-| web2py            | 2.1.1   |     Y    |          |            |              |             |
-| wheezy.template   | 0.1.167 |     Y    |          |            |              |             |
+| Engine          | Version | Python | Technology | Package SLoC | Engine SLoC |
+|-----------------|---------|:------:|------------|-------------:|------------:|
+| bottle          | 0.12.9  |    2   | 1, 2       |       2, 736 |       2,736 |
+| chameleon       | 2.24    |    2   | 1, 2, 3    |       17,604 |      17,604 |
+| cheetah         | 2.4.4   |  C, 2  | 1, 2, 3    |        9,403 |       9,403 |
+| cinje           | 1.0     |  2, 3  | 4          |          965 |         965 |
+| django          | 1.8.7   |    2   | 1, 2, 3    |       73,757 |       3,656 |
+| jinja2          | 2.8     |    2   | 1, 2, 3    |        6,438 |       6,438 |
+| mako            | 1.0.3   |    2   | 1, 2, 3    |        5,026 |       5,026 |
+| tenjin          | 1.1.1   |    2   | 1, 2       |        1,374 |       1,374 |
+| tornado         | 4.3     |  C, 2  | 1          |       22,839 |         542 |
+| web2py          | 2.1.1   |    2   | 1, 2, 3    |       54,866 |         413 |
+| wheezy.template | 0.1.167 |    2   | 1, 2, 3    |        1,039 |       1,039 |
 
-1. Class-Based
+1. Class-Based Usage
 2. Regular Expressions
+3. Complete Parser/Compiler/AST
 
 ## Big Table
 
