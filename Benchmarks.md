@@ -48,9 +48,32 @@ Variants marked as `unsafe` have escaping unceremoniously disabled.  Variants ma
 | web2py            |    72.87 |     13.72 |     295,015 |           20 |
 | wheezy.template   |    12.63 |     79.17 |      93,009 |           12 |
 
+### Pypy 4.0.0 (2.7.10)
+
+As a note, some C optimizations could not be compiled for this environment.  Cheetah is especially harmed by this.
+
+| Pypy Engine       | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| chameleon         |     9.61 |    104.07 |     193,036 |           25 |
+| cheetah           |    23.41 |     42.71 |     755,039 |           33 |
+| cinje             |    11.91 |     83.97 |     153,010 |           16 |
+| cinje_fancy_all   |     9.99 |    100.12 |     157,038 |           25 |
+| cinje_fancy_first |     0.02 | 44,402.96 |         171 |           25 |
+| cinje_flush_all   |     9.36 |    106.86 |     153,030 |           16 |
+| cinje_flush_first |     0.02 | 45,679.63 |         160 |           17 |
+| cinje_unsafe      |     8.34 |    119.87 |      13,010 |           10 |
+| jinja2            |    11.32 |     88.35 |     123,018 |           27 |
+| list_append       |     6.25 |    160.02 |      93,007 |           10 |
+| list_extend       |     7.93 |    126.08 |      53,007 |           10 |
+| mako              |     7.43 |    134.58 |     153,038 |           40 |
+| tenjin            |     9.58 |    104.34 |     123,010 |           15 |
+| tenjin_unsafe     |     6.57 |    152.10 |      13,010 |           11 |
+| tornado           |    11.74 |     85.18 |     233,021 |           23 |
+| wheezy.template   |     6.45 |    155.12 |      93,009 |           12 |
+
 ### Python 3.4
 
-| Python 2.7 Engine | msec/gen |   gen/sec | total calls | unique calls |
+| Python 3.4 Engine | msec/gen |   gen/sec | total calls | unique calls |
 |-------------------|---------:|----------:|------------:|-------------:|
 | chameleon         |    33.09 |     30.22 |     182,033 |           25 |
 | cinje             |    24.64 |     36.18 |      84,011 |           16 |
