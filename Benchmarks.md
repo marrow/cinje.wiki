@@ -46,3 +46,23 @@ Variants marked as `unsafe` have escaping unceremoniously disabled.  Variants ma
 | tornado           |    34.28 |     29.17 |     233,021 |           23 |
 | web2py            |    72.87 |     13.72 |     295,015 |           20 |
 | wheezy.template   |    12.63 |     79.17 |      93,009 |           12 |
+
+### Python 3.4
+
+| Python 2.7 Engine | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| chameleon         |    33.09 |     30.22 |     182,033 |           25 |
+| cinje             |    24.64 |     36.18 |      84,011 |           16 |
+| cinje_fancy_all   |    26.46 |     37.79 |      88,038 |           24 |
+| cinje_fancy_first |     0.03 | 35,651.58 |         104 |           24 |
+| cinje_flush_all   |    25.98 |     38.49 |      84,031 |           16 |
+| cinje_flush_first |     0.03 | 38,651.58 |          93 |           17 |
+| cinje_unsafe      |     6.32 |    158.23 |      14,011 |           12 |
+| jinja2            |    20.26 |     49.36 |      60,020 |           27 |
+| list_append       |    26.17 |     38.21 |     103,008 |           12 |
+| list_extend       |    26.01 |     38.44 |      63,008 |           12 |
+| mako              |    19.38 |     51.61 |      93,036 |           37 |
+| tenjin            |    19.02 |     52.58 |     123,012 |           16 |
+| tenjin_unsafe     |     6.47 |    154.47 |      13,012 |           12 |
+| tornado           |    58.39 |     17.13 |     353,023 |           23 |
+| wheezy.template   |    26.69 |     37.46 |     103,010 |           14 |
