@@ -17,6 +17,8 @@ setup(
 
 The entry point must refer to the class used as the code transformer.  Cinje, when transforming template source into Python source, will automatically discover and utilize any plugins declared in this way.
 
+It is important to note that pages are not "re-compiled" if they have a current and valid byte code cache file (matching `.pyc` or `.pyo`).  Because of this, newly registered extensions won't be automatically utilized by previously compiled templates.  This is a design feature; it armours production code (or third-party templates) from changes within your own application as a side-effect of highly performant caching.  If ever you notice your directive wasn't used after adding, remember to clear byte code caches.
+
 
 ## Line Transformation
 
