@@ -91,3 +91,32 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 | tenjin_unsafe     |     6.47 |    154.47 |      13,012 |           12 |
 | tornado           |    58.39 |     17.13 |     353,023 |           23 |
 | wheezy.template   |    26.69 |     37.46 |     103,010 |           14 |
+
+### Python 3.5
+
+| Python 3.5 Engine | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| cinje             |    39.12 |     25.56 |     154,011 |           18 |
+| cinje_fancy_all   |    40.14 |     24.91 |     158,038 |           24 |
+| cinje_fancy_first |     0.04 | 25,150.49 |         174 |           26 |
+| cinje_flush_all   |    39.07 |     25.60 |     154,031 |           18 |
+| cinje_flush_first |     0.04 | 25,497.59 |         163 |           19 |
+| cinje_unsafe      |     6.97 |    143.47 |      14,011 |           12 |
+| list_append       |    24.92 |     40.13 |     103,008 |           12 |
+| list_extend       |    24.94 |     40.10 |      63,008 |           12 |
+| tornado           |    53.70 |     18.62 |     353,023 |           23 |
+
+### Python 3.5 Nuitka
+
+| Python 3.5 Engine | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| cinje             |    32.22 |     31.04 |         N/A |          N/A |
+| cinje_fancy_all   |    34.22 |     29.22 |         N/A |          N/A |
+| cinje_fancy_first |     0.04 | 24,460.98 |         N/A |          N/A |
+| cinje_flush_all   |    31.47 |     31.78 |         N/A |          N/A |
+| cinje_flush_first |     0.03 | 30,927.69 |         N/A |          N/A |
+| cinje_unsafe      |     6.98 |    143.30 |         N/A |          N/A |
+| list_append       |    24.88 |     40.20 |         N/A |          N/A |
+| list_extend       |    23.59 |     42.39 |         N/A |          N/A |
+| tornado           |    45.40 |     22.03 |         N/A |          N/A |
+
