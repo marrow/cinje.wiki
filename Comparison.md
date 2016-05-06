@@ -36,7 +36,8 @@ Ancillary (sometimes optional, but installed) dependencies:
 | Complexity 95th %     |        8 |     9 |     8 |     12 |
 | Maximum Complexity    |       19 |    38 |    22 |     23 |
 | # > 15 Complexity     |        1 |     8 |     4 |      1 |
-| Bytecode Size         | 42541 (42 KiB) | 462830 (452 KiB) | 197737 (193 KiB) | 59891 (58 KiB) |
+| Bytecode Size (Bytes) |    42541 | 462830 | 197737 | 59891 |
+| Bytecode Size (KiB)   |   42 KiB | 452 KiB | 193 KiB | 58 KiB |
 
 ### Template Rendering
 
