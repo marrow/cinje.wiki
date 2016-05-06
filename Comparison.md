@@ -1,5 +1,15 @@
 The following is a general comparison between different engines.  It'll be expanded and updated as time allows and new versions of the various engines become available.
 
+# Summary
+
+Jinja2's statistics vs. Mako, say, indicate that while it doesn't have substantially more individual lines, those individual lines are far, far more complex individually (bytecode size scale difference), and that those lines are arranged with greater Mccabe complexity in the flow control structures.  Both generally greater complexity, but also far more specific instances of excessive complexity, including a worst-case that's basically off the chart, despite having theoretically greater internal structure due to the # functions / classes distinction.
+
+Though all evaluated engines except tenjin, which uses module compression techniques to merge multiple modules into one file, organize the code into modules with functionally similar purposes, cinje basically isn't comparable in terms of code density.
+
+Some people just like to watch CPUs burn.
+
+# Methodology
+
 Versions represented:
 
 * [`cinje==1.1.0`](https://pypi.python.org/pypi/cinje/1.1.0)
