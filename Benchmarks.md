@@ -1,15 +1,6 @@
-## User Contributed Performance
-
-Community members occasionally test out template rendering performance in non-Python engines.  These statistics are non-normalized (i.e. not useful for relative comparison) based on hand-translation of [the bigtable suite](https://github.com/marrow/cinje/blob/develop/example/bigtable.py#L3-L21) into forms consumable by those third-party packages.
-
-| Engine            |  Version |  msec/gen |     gen/sec |
-|-------------------|---------:|----------:|------------:|
-| Mithril           |      TBD |       TBD |         TBD |
-
-
 ## Engines
 
-These are the official, normalized benchmark results generated using the [benchmark.py](https://github.com/marrow/cinje/blob/develop/example/benchmark.py) tool.
+These are the official, normalized benchmark results generated using the [benchmark.py](https://github.com/marrow/cinje/blob/develop/example/benchmark.py) and [sloccount](http://www.dwheeler.com/sloccount/) tools.
 
 | Engine          | Version |  Python | Technology | Package SLoC | Engine SLoC |
 |-----------------|---------|:-------:|------------|-------------:|------------:|
@@ -130,3 +121,12 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 | list_append       |    24.88 |     40.20 |         N/A |          N/A |
 | list_extend       |    23.59 |     42.39 |         N/A |          N/A |
 | tornado           |    45.40 |     22.03 |         N/A |          N/A |
+
+
+## User Contributed Performance
+
+Community members occasionally test out template rendering performance in non-Python engines.  These statistics are non-normalized (i.e. not useful for relative comparison) based on hand-translation of [the bigtable suite](https://github.com/marrow/cinje/blob/develop/example/bigtable.py#L3-L21) into forms consumable by those third-party packages.
+
+| Engine            |  Version |  msec/gen |     gen/sec |
+|-------------------|---------:|----------:|------------:|
+| Mithril           |      TBD |       TBD |         TBD |
