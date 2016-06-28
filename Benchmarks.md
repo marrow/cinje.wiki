@@ -129,4 +129,4 @@ Community members occasionally test out template rendering performance in non-Py
 
 | Engine            | Hardware      |  Version |  msec/gen |     gen/sec |      vs. py3.4 |
 |-------------------|---------------|---------:|----------:|------------:|---------------:|
-| Mithril           | Intel i5-2500 |    0.2.5 |   250-300 |        3.33 | 10,695x SLOWER |
+| [Mithril](http://sprunge.us/gdOF?js) | Intel i5-2500 | 0.2.5 | 260 | 3.85 | – 9,269x |
