@@ -127,6 +127,6 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 
 Community members occasionally test out template rendering performance in non-Python engines.  These statistics are non-normalized (i.e. not useful for relative comparison) based on hand-translation of [the bigtable suite](https://github.com/marrow/cinje/blob/develop/example/bigtable.py#L3-L21) into forms consumable by those third-party packages.
 
-| Engine            |  Version |  msec/gen |     gen/sec |
-|-------------------|---------:|----------:|------------:|
-| Mithril           |      TBD |       TBD |         TBD |
+| Engine            | Hardware      |  Version |  msec/gen |     gen/sec |      vs. py3.4 |
+|-------------------|---------------|---------:|----------:|------------:|---------------:|
+| Mithril           | Intel i5-2500 |    0.2.5 |   250-300 |        3.33 | 10,695x SLOWER |
