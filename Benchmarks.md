@@ -15,6 +15,7 @@ These are the official, normalized benchmark results generated using the [benchm
 | tornado         | 4.3     | C, 2, 3 | 1          |       22,839 |         542 |
 | web2py          | 2.1.1   |    2    | 1, 2, 3    |       54,866 |         413 |
 | wheezy.template | 0.1.167 |   2, 3  | 1, 2, 3    |        1,039 |       1,039 |
+| genshi          | 0.7.1   |   2, 3  | 1, 3, 4    |       16,217 |      14,623 | 
 
 1. Class-Based Usage
 2. Regular Expressions
@@ -122,6 +123,30 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 | list_extend       |    23.59 |     42.39 |         N/A |          N/A |
 | tornado           |    45.40 |     22.03 |         N/A |          N/A |
 
+
+### Python 3.7
+
+| Python 3.7 Engine | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| bottle            |    23.71 |     42.17 |     133,017 |           21 |
+| chameleon         |    43.44 |     23.02 |     214,043 |           26 |
+| cheetah3          |   103.86 |      9.63 |     235,020 |           24 |
+| cinje             |    20.27 |     49.33 |      82,011 |           14 |
+| cinje_fancy_all   |    21.19 |     47.19 |      86,038 |           22 |
+| cinje_fancy_first |     0.02 | 43,473.55 |         102 |           22 |
+| cinje_flush_all   |    20.68 |     48.35 |      82,031 |           14 |
+| cinje_flush_first |     0.02 | 47,937.54 |          91 |           15 |
+| cinje_unsafe      |     5.92 |    168.86 |      12,011 |           10 |
+| genshi            |   378.40 |      2.64 |   1,519,217 |           72 |
+| jinja2            |    17.53 |     57.06 |      61,022 |           29 |
+| list_append       |    24.96 |     40.07 |     103,008 |           12 |
+| list_extend       |    21.46 |     46.60 |      63,008 |           12 |
+| mako              |    20.59 |     48.57 |      93,036 |           37 |
+| tenjin            |    19.98 |     50.04 |     123,012 |           16 |
+| tenjin_unsafe     |     8.93 |    111.98 |      13,012 |           12 |
+| tornado           |    60.32 |     16.58 |     353,023 |           23 |
+
+[Recommendation from the above: stop naming your template engine like it's fast.  Cheetah and Tornado are two of the worst performers.]
 
 ## User Contributed Performance
 
