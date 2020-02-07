@@ -38,7 +38,7 @@ This can even be incorporated into the template itself as an if-main block:
 : from cinje import flatten
 
 : if __name__ == '__main__'
-    : cinje.flatten(hello(), file='hello.html', encoding='utf-8')
+    : flatten(hello(), file='hello.html', encoding='utf-8')
 ```
 </details>
 
