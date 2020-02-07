@@ -35,6 +35,9 @@ This can even be incorporated into the template itself as an if-main block:
 <details open><summary>appended to <samp>template.py</samp></summary>
 
 ```python
+: end # using
+: end # def
+
 : from cinje import flatten
 
 : if __name__ == '__main__'
