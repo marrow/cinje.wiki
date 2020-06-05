@@ -6,7 +6,7 @@ The final version of cinje (proper use does not capitalize the name unless at th
 
 * Execution of the template to generate page content.
 
-On the first, the other approahces tried included: classical grammar-based parser/generator, regular expression string replacement, and buffering iterative string translation, before settling on a reentrant streaming approach.  This generates the code that is eventually executed during application runtime.
+On the first, the other approaches tried included: classical grammar-based parser/generator, regular expression string replacement, and buffering iterative string translation, before settling on a reentrant streaming approach.  This generates the code that is eventually executed during application runtime.
 
 Parser/generators are extremely complex, with formal structures and organization that require effectively implementing the engine as a new programming language whose interpreter happens to be written in Python.  This is exceptionally sub-optimal from the perspectives of performance (using an interpreted language to write an interpreter is inherantly slow) and simplicity (you need to replicate the logic of Python yourself), though it does give Jinja2 one feature that cinje will never compete with: sandbox isolation.  The cost is an additional 4000 to 6000 lines of code in the engine, all of which needs testing.  There are no parser/generator engines smaller than 4000 lines of code or so.
 
