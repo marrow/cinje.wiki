@@ -148,6 +148,37 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 
 [Recommendation from the above: stop naming your template engine like it's fast.  Cheetah and Tornado are two of the worst performers.]
 
+### Python 3.8
+
+Note: these results were generated on a desktop workstation, whereas the above were generated on a workstation-class notebook. These results may, as a whole, greatly exceed prior ones.
+
+name,msec,gensec
+cinje_flush_first,0.02,57818.51
+jinja2,21.17,47.23
+json_dumps,2.43,410.84
+
+| Python 3.8 Engine | msec/gen |   gen/sec | total calls | unique calls |
+|-------------------|---------:|----------:|------------:|-------------:|
+| bottle            |    14.65 |     68.27 |     133,017 |           21 |
+| chameleon         |    28.47 |     35.13 |     181,037 |           23 |
+| cheetah3          |     |       |      |            |
+| cinje             |    17.65 |     56.67 |      82,011 |           14 |
+| cinje_fancy_all   |    17.22 |     58.07 |      86,038 |           22 |
+| cinje_fancy_first |     0.02 | 52,769.31 |         102 |           22 |
+| cinje_flush_all   |    16.51 |     60.55 |      82,031 |           14 |
+| cinje_flush_first |     0.02 | 55,385.15 |          91 |           15 |
+| cinje_unsafe      |     4.01 |    249.44 |      12,011 |           10 |
+| genshi            |   233.91 |      4.28 |   1,519,211 |           71 |
+| jinja2            |    21.23 |     47.11 |     121,043 |           36 |
+| list_append       |     9.48 |    105.51 |     113,008 |           11 |
+| list_extend       |     8.26 |    121.09 |      73,008 |           11 |
+| mako              |    15.12 |     66.13 |      93,044 |           41 |
+| tenjin            |    12.48 |     80.13 |     123,012 |           16 |
+| tenjin_unsafe     |     6.23 |    160.58 |      13,012 |           12 |
+| tornado           |    35.08 |     28.50 |     353,023 |           23 |
+| wheezy_template   |     9.33 |    107.24 |     113,010 |           13 |
+
+
 ## User Contributed Performance
 
 Community members occasionally test out template rendering performance in non-Python engines.  These statistics are non-normalized (i.e. not useful for relative comparison) based on hand-translation of [the bigtable suite](https://github.com/marrow/cinje/blob/develop/example/bigtable.py#L3-L21) into forms consumable by those third-party packages.
