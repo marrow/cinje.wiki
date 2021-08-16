@@ -170,6 +170,7 @@ json_dumps,2.43,410.84
 | cinje_unsafe      |     4.01 |    249.44 |      12,011 |           10 |
 | genshi            |   233.91 |      4.28 |   1,519,211 |           71 |
 | jinja2            |    21.23 |     47.11 |     121,043 |           36 |
+| json.dumps        |     2.32 |    430.61 |          11 |           11 |
 | list_append       |     9.48 |    105.51 |     113,008 |           11 |
 | list_extend       |     8.26 |    121.09 |      73,008 |           11 |
 | mako              |    15.12 |     66.13 |      93,044 |           41 |
@@ -178,6 +179,7 @@ json_dumps,2.43,410.84
 | tornado           |    35.08 |     28.50 |     353,023 |           23 |
 | wheezy_template   |     9.33 |    107.24 |     113,010 |           13 |
 
+**Note:** The JSON results may look a little odd. On one hand, there are virtually no function calls involved. This is because this process is backed by C code from CPython's standard library. Second, that its performance is _atrocious_.
 
 ## User Contributed Performance
 
