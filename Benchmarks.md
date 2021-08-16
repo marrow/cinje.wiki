@@ -156,7 +156,7 @@ Note: these results were generated on a desktop workstation, whereas the above w
 |-------------------|---------:|----------:|------------:|-------------:|
 | bottle            |    14.65 |     68.27 |     133,017 |           21 |
 | chameleon         |    28.47 |     35.13 |     181,037 |           23 |
-| cheetah3          |     |       |      |            |
+| cheetah3          |    73.21 |     13.66 |     245,020 |           23 |
 | cinje             |    17.65 |     56.67 |      82,011 |           14 |
 | cinje_fancy_all   |    17.22 |     58.07 |      86,038 |           22 |
 | cinje_fancy_first |     0.02 | 52,769.31 |         102 |           22 |
