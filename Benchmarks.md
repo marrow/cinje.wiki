@@ -152,11 +152,6 @@ As a note, some C optimizations could not be compiled for this environment.  Che
 
 Note: these results were generated on a desktop workstation, whereas the above were generated on a workstation-class notebook. These results may, as a whole, greatly exceed prior ones.
 
-name,msec,gensec
-cinje_flush_first,0.02,57818.51
-jinja2,21.17,47.23
-json_dumps,2.43,410.84
-
 | Python 3.8 Engine | msec/gen |   gen/sec | total calls | unique calls |
 |-------------------|---------:|----------:|------------:|-------------:|
 | bottle            |    14.65 |     68.27 |     133,017 |           21 |
